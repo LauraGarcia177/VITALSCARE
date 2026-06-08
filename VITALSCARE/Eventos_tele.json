@@ -1,0 +1,48 @@
+[{
+  "_id": {
+    "$oid": "6a248cad23634f46548629f0"
+  },
+  "id_evento": "evt_03DE2E",
+  "id_paciente": "P001",
+  "medico_registrador": "dr_gomez",
+  "fecha_registro": "2026-06-06",
+  "fecha_creacion_doc": "2026-06-06 16:10:05",
+  "tipo_evento": "Taquicardia Ventricular",
+  "descripcion_clinica": "Evento de prueba validacion",
+  "etiquetas": [
+    "prueba",
+    "taquicardias"
+  ],
+  "metricas_choque": {
+    "energia_entregada_joules": 0,
+    "duracion_segundos": 15
+  },
+  "archivos_adjuntos": {
+    "ruta_ecg": null,
+    "tipo_archivo": null
+  }
+},
+{
+  "_id": {
+    "$oid": "6a24b2ed4a63ff64bf9728c8"
+  },
+  "id_evento": "evt_56F4B9",
+  "id_paciente": "1020304050",
+  "medico_registrador": "dr_gomez",
+  "fecha_registro": "2026-06-06",
+  "fecha_creacion_doc": "2026-06-06 18:53:17",
+  "tipo_evento": "Taquicardia Ventricular",
+  "descripcion_clinica": "Episodio de prueba",
+  "etiquetas": [
+    "prueba",
+    "ventricular"
+  ],
+  "metricas_choque": {
+    "energia_entregada_joules": 0,
+    "duracion_segundos": 15
+  },
+  "archivos_adjuntos": {
+    "ruta_ecg": null,
+    "tipo_archivo": null
+  }
+}]

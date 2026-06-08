@@ -1,0 +1,28 @@
+
+[
+  {
+    "nombre": "admin_carlos",
+    "rol": "administrador",
+    "password": "admin123"
+  },
+  {
+    "nombre": "admin_lucia",
+    "rol": "administrador",
+    "password": "bio2026"
+  },
+  {
+    "nombre": "dr_martinez",
+    "rol": "medico",
+    "password": "medico123"
+  },
+  {
+    "nombre": "dr_gomez",
+    "rol": "medico",
+    "password": "cardio456"
+  },
+  {
+    "nombre": "dr_torres",
+    "rol": "medico",
+    "password": "torres789"
+  }
+]

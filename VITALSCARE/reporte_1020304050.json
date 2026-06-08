@@ -1,0 +1,19 @@
+[
+    {
+        "id_registro": 11,
+        "id_medico": 1,
+        "id_dispositivo": 1,
+        "id_paciente": "1020304050",
+        "fecha_registro": "2026-06-06",
+        "hora_registro": "14:30:00",
+        "bateria": 85.0,
+        "impedancia": 650.0,
+        "frecuencia_cardiaca": 72.0,
+        "hrv": 55.0,
+        "actividad_fisica": 2.5,
+        "spo2": 98.0,
+        "temperatura": 36.7,
+        "presion_sistolica": 120.0,
+        "presion_diastolica": 80.0
+    }
+]
